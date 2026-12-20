@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#B4C5FF</color>
+    <color name="md_theme_on_primary">#002A77</color>
+    <color name="md_theme_primary_container">#1E42B0</color>
+    <color name="md_theme_on_primary_container">#DCE3FF</color>
+    <color name="md_theme_secondary">#C0C6DC</color>
+    <color name="md_theme_on_secondary">#2A3042</color>
+    <color name="md_theme_secondary_container">#414659</color>
+    <color name="md_theme_on_secondary_container">#DCE2F9</color>
+    <color name="md_theme_surface">#131316</color>
+    <color name="md_theme_on_surface">#E4E1E6</color>
+    <color name="md_theme_surface_variant">#45464F</color>
+    <color name="md_theme_on_surface_variant">#C6C5D0</color>
+    <color name="md_theme_outline">#90909A</color>
+    <color name="md_theme_error">#FFB4AB</color>
+    <color name="diff_highlight_bg">#6B5A00</color>
+    <color name="diff_highlight_fg">#FFF8E1</color>
+    <color name="ic_launcher_background">#1E42B0</color>
+</resources>

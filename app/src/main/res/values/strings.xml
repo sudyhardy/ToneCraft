@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ToneCraft</string>
+
+    <!-- Draft -->
+    <string name="draft_title">ToneCraft</string>
+    <string name="draft_hint">What do you want to say?</string>
+    <string name="draft_helper">Write your rough draft, pick a tone, then rewrite.</string>
+    <string name="error_empty_draft">Write at least a few words to rewrite</string>
+    <string name="error_too_long">Keep your draft under 1000 characters</string>
+    <string name="error_api_key_required">API key required for live rewrite. Add XAI_API_KEY to local.properties (console.x.ai) and rebuild.</string>
+    <string name="api_key_banner">Live AI key missing — set XAI_API_KEY in local.properties, then rebuild.</string>
+    <string name="char_counter">%1$d / 1000</string>
+    <string name="btn_rewrite">Rewrite</string>
+    <string name="btn_history">History</string>
+    <string name="tone_label">Tone</string>
+    <string name="length_label">Length: %1$s</string>
+    <string name="tone_professional">Professional</string>
+    <string name="tone_friendly">Friendly</string>
+    <string name="tone_concise">Concise</string>
+    <string name="tone_polite_decline">Polite Decline</string>
+    <string name="length_shorter">Shorter</string>
+    <string name="length_balanced">Balanced</string>
+    <string name="length_detailed">Detailed</string>
+    <string name="try_example">Try example</string>
+    <string name="example_awkward_decline">Awkward decline</string>
+    <string name="example_late_update">Late update</string>
+    <string name="example_quick_ask">Quick ask</string>
+    <string name="sample_awkward_decline">hey i cant come tomorrow sorry</string>
+    <string name="sample_late_update">sorry this is late — still working on the report, should finish tonight</string>
+    <string name="sample_quick_ask">can you send me the files when you get a chance thanks</string>
+    <string name="loading_smoothing">Smoothing tone…</string>
+    <string name="loading_tightening">Tightening phrasing…</string>
+    <string name="loading_polishing">Polishing wording…</string>
+    <string name="cd_toggle_theme">Toggle light or dark theme</string>
+    <string name="cd_open_history">Open rewrite history</string>
+
+    <!-- Compare -->
+    <string name="compare_title">Compare</string>
+    <string name="label_original">Original</string>
+    <string name="label_rewritten">Rewrite</string>
+    <string name="show_changes">Show changes</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_email">Email</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_regenerate">Regenerate</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="saved_to_history">Saved to history</string>
+    <string name="share_chooser_title">Share rewrite</string>
+    <string name="email_subject">Rewritten message</string>
+    <string name="cd_copy">Copy rewritten text</string>
+    <string name="cd_share">Share rewritten text</string>
+    <string name="cd_email">Email rewritten text</string>
+    <string name="error_generic">Something went wrong. Please retry.</string>
+    <string name="meta_tone_length">%1$s · %2$s</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No saved rewrites yet.\nCreate one from the draft screen.</string>
+    <string name="history_deleted">Rewrite deleted</string>
+    <string name="undo">Undo</string>
+    <string name="cd_delete_item">Delete rewrite</string>
+    <string name="read_only_banner">Saved rewrite</string>
+</resources>

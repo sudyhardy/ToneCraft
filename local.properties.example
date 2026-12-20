@@ -1,0 +1,8 @@
+## Copy to local.properties and set your SDK path (Android Studio usually creates this).
+## sdk.dir=/Users/YOU/Library/Android/sdk
+
+## xAI Grok for live AI rewrites (local.properties is gitignored):
+## Get a key at https://console.x.ai/
+## XAI_API_KEY=your_xai_api_key_here
+## XAI_MODEL=grok-3-mini
+## (aliases also work: GROK_API_KEY / GROK_MODEL)
